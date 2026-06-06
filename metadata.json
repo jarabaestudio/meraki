@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Meraki SPA - Los Palos Grandes",
+  "description": "Experiencia premium de bienestar, depilacion laser soprano y tratamientos esteticos avanzados en Caracas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
